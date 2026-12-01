@@ -1,0 +1,6 @@
+{
+  "name": "SIGAP — Pengelolaan Krisis Media Sosial",
+  "description": "Platform respons dan pengelolaan krisis media sosial dengan tiga mode tata letak interaktif, alur kerja flowchart, dan editor pernyataan resmi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
